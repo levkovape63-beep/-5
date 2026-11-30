@@ -286,4 +286,4 @@ flowchart LR
 6. Ozon Developers. [Как работает Seller API: авторизация, настройка и первые шаги](https://dev.ozon.ru/start/297-Kak-rabotaet-Seller-API-avtorizatsiia-nastroika-i-pervye-shagi).
 7. Ozon Seller API. [Документация](https://docs.ozon.ru/api/seller/).
 
-Источники проверены 30 ноября 2026 года.
+Источники проверены 30 ноября 2026 года
